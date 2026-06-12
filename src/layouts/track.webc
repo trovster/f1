@@ -1,0 +1,15 @@
+---
+layout: default.webc
+---
+<track-detail
+    :track="({
+        title,
+        location: location ?? (typeof county !== 'undefined' ? county : ''),
+        country,
+        direction,
+        length,
+        status,
+        turns,
+        content,
+    })"
+></track-detail>

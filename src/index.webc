@@ -1,0 +1,31 @@
+---
+title: Formula One Tracks
+description: Formula One tracks built using minimator.
+bodyClass: page page-home
+---
+<section class="space-y-10">
+    <div class="max-w-3xl">
+        <p class="text-xl text-zinc-700">
+            A catalogue of Formula One circuits using minimator.
+        </p>
+        <p class="mt-1 text-base text-zinc-600">
+            Each track page includes the circuit location, latest Formula One layout length, turn count, race history, and a link back to the source information.
+        </p>
+    </div>
+
+    <div class="space-y-5">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <h2 class="text-2xl font-semibold tracking-normal text-zinc-950">Featured Tracks</h2>
+            </div>
+
+            <a href="/tracks/" class="text-sm font-medium text-zinc-700 underline underline-offset-4 hover:text-zinc-950">View all tracks</a>
+        </div>
+
+        <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <li webc:for="item of collections.tracks.filter((track) => track.data.featured).slice(0, 6)">
+                <track-card :url="item.url" :title="item.data.title"></track-card>
+            </li>
+        </ul>
+    </div>
+</section>

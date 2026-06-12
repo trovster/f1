@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer components {
+    .button {
+        @apply inline-flex items-center justify-center border border-zinc-950 bg-zinc-950 px-4 py-2 text-sm font-medium text-white underline-offset-4 hover:bg-white hover:text-zinc-950 focus:outline-none focus:ring-2 focus:ring-zinc-950 focus:ring-offset-2;
+    }
+
+    .button--secondary {
+        @apply border-zinc-300 bg-white text-zinc-950 hover:border-zinc-950 hover:bg-zinc-50;
+    }
+}

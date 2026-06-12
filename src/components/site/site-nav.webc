@@ -1,0 +1,7 @@
+<nav aria-label="Primary">
+    <ul class="flex gap-4 text-sm font-medium">
+        <li><a href="/" class="text-zinc-700 underline-offset-4 hover:text-zinc-950 hover:underline">Home</a></li>
+        <li><a href="/tracks/" class="text-zinc-700 underline-offset-4 hover:text-zinc-950 hover:underline">Tracks</a></li>
+        <li><a href="/about/" class="text-zinc-700 underline-offset-4 hover:text-zinc-950 hover:underline">About</a></li>
+    </ul>
+</nav>
