@@ -10,6 +10,7 @@ layout: default.webc
         length,
         status,
         turns,
+        slug: page.fileSlug,
         content,
     })"
 ></track-detail>

@@ -12,7 +12,10 @@ permalink: 404.html
     <div class="prose">
         <p>The page you requested does not exist in this archive.</p>
 
-        <p>You can head back to the photo listing or <a href="/about/" class="link">read more about the project</a>.</p>
+        <p>
+            You can head back to the <a href="/tracks/" class="link">track listing</a>
+            or <a href="/about/" class="link">read more about the project</a>.
+        </p>
     </div>
 
     <div class="flex flex-wrap gap-3">

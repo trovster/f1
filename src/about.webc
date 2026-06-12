@@ -10,7 +10,8 @@ bodyClass: page page-about page-general
 
     <div class="prose">
         <p>
-            This website recreates the Formula One tracks using <a href="https://minimator.maxwellito.com">minimator</a>.
+            This website recreates provides some basic information about the Formula One
+            race tracks, with circuit diagrams built using <a href="https://minimator.maxwellito.com" class="link">minimator</a>.
         </p>
     </div>
 

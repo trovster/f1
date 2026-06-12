@@ -6,10 +6,13 @@ bodyClass: page page-home
 <section class="space-y-10">
     <div class="max-w-3xl">
         <p class="text-xl text-zinc-700">
-            A catalogue of Formula One circuits using minimator.
+            A catalogue of Formula One circuits, with circuit diagram built using
+            <a href="https://minimator.maxwellito.com" class="link">minimator</a>.
         </p>
         <p class="mt-1 text-base text-zinc-600">
-            Each track page includes the circuit location, latest Formula One layout length, turn count, race history, and a link back to the source information.
+            Each track page includes basic circuit information, including the location,
+            the latest Formula One layout length, turn count, direction, brief description,
+            and a circuit diagram.
         </p>
     </div>
 

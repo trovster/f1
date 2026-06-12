@@ -1,35 +1,45 @@
-<article class="mx-auto space-y-10">
+<article class="mx-auto space-y-6">
     <header>
-        <p class="text-sm font-medium uppercase tracking-normal text-zinc-500" @text="track.country"></p>
-        <div class="mt-2">
+        <p class="text-sm font-medium uppercase tracking-normal text-zinc-500 mb-2" @text="track.country"></p>
+        <div>
             <h1 class="text-4xl font-semibold tracking-normal text-zinc-950" @text="track.title"></h1>
             <p class="text-lg text-zinc-600" @text="track.location"></p>
         </div>
     </header>
 
-    <section aria-label="Track facts" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <section aria-label="Track Facts" class="grid gap-4 grid-cols-2 md:grid-cols-4">
         <div class="border border-zinc-200 p-4">
             <h2 class="text-sm font-medium text-zinc-500">Length</h2>
-            <p class="mt-2 text-lg font-semibold text-zinc-950" @text="lengthKm(track.length)"></p>
-            <!-- <p class="mt-1 text-sm text-zinc-600" @text="lengthMiles(track.length)"></p> -->
+            <p class="text-lg font-semibold text-zinc-950" @text="lengthKm(track.length)"></p>
         </div>
 
         <div class="border border-zinc-200 p-4">
             <h2 class="text-sm font-medium text-zinc-500">Turns</h2>
-            <p class="mt-2 text-lg font-semibold text-zinc-950" @text="track.turns"></p>
+            <p class="text-lg font-semibold text-zinc-950" @text="track.turns"></p>
         </div>
 
         <div class="border border-zinc-200 p-4">
             <h2 class="text-sm font-medium text-zinc-500">Direction</h2>
-            <p class="mt-2 text-lg font-semibold text-zinc-950" @text="track.direction"></p>
+            <p class="text-lg font-semibold text-zinc-950" @text="track.direction"></p>
         </div>
 
         <div class="border border-zinc-200 p-4">
             <h2 class="text-sm font-medium text-zinc-500">Status</h2>
-            <p class="mt-2 text-lg font-semibold capitalize text-zinc-950" @text="track.status"></p>
+            <p class="text-lg font-semibold capitalize text-zinc-950" @text="track.status"></p>
         </div>
     </section>
 
     <div class="prose max-w-none text-zinc-700" @raw="track.content"></div>
+
+    <section webc:if="['monza', 'silverstone-circuit'].includes(track.slug)">
+        <canvas
+            data-circuit-layout
+            :data-circuit="track.slug"
+            width="1200"
+            height="760"
+            aria-label="Circuit layout canvas"
+            class="block h-auto w-full border border-zinc-200 bg-zinc-50"
+        ></canvas>
+    </section>
 
 </article>

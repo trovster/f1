@@ -22,6 +22,7 @@ export default (config) => {
     config.addWatchTarget("./public/css")
     config.addWatchTarget("./public/js")
     config.addPassthroughCopy({
+        "public/data/": "/data/",
         "public/fonts/": "/fonts/",
         "public/js/": "/js/",
     })
