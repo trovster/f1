@@ -3,7 +3,7 @@ title: "Suzuka International Racing Course"
 location: "Suzuka, Japan"
 city: "Suzuka"
 country: "Japan"
-direction: "Part clockwise and part anti-clockwise (figure of eight)"
+direction: "Figure of Eight"
 length: 5807
 turns: 18
 status: "current"
