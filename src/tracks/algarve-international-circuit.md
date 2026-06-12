@@ -6,7 +6,7 @@ country: "Portugal"
 direction: "Clockwise"
 length: 4653
 turns: 15
-status: "future-returning"
+status: "future"
 enabled: true
 url: "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
 ---

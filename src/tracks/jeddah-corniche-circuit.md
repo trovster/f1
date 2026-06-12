@@ -6,7 +6,7 @@ country: "Saudi Arabia"
 direction: "Anti-clockwise"
 length: 6174
 turns: 27
-status: "future-returning"
+status: "future"
 enabled: true
 url: "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"
 ---

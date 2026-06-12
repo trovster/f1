@@ -6,7 +6,7 @@ country: "Turkey"
 direction: "Anti-clockwise"
 length: 5338
 turns: 14
-status: "future-returning"
+status: "future"
 enabled: true
 url: "https://en.wikipedia.org/wiki/Istanbul_Park"
 ---

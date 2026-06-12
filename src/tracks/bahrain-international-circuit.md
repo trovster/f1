@@ -6,7 +6,7 @@ country: "Bahrain"
 direction: "Clockwise"
 length: 5412
 turns: 15
-status: "future-returning"
+status: "future"
 enabled: true
 url: "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
 ---
