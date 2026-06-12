@@ -1,0 +1,136 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "autodromo-jose-carlos-pace",
+  "title": "Autodromo José Carlos Pace",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 47,
+    "height": 29,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        29,
+        27.35
+      ],
+      "to": [
+        29,
+        24.65
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          29,
+          26
+        ],
+        "to": [
+          12,
+          26
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          12,
+          26
+        ],
+        "to": [
+          3,
+          19
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          19
+        ],
+        "to": [
+          6,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          6,
+          10
+        ],
+        "to": [
+          15,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          15,
+          7
+        ],
+        "to": [
+          23,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          23,
+          3
+        ],
+        "to": [
+          36,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          36,
+          4
+        ],
+        "to": [
+          44,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          11
+        ],
+        "to": [
+          41,
+          20
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          41,
+          20
+        ],
+        "to": [
+          33,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          33,
+          21
+        ],
+        "to": [
+          29,
+          26
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "silverstone-circuit",
+  "title": "Silverstone Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 62,
+    "height": 38,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        28,
+        31.25
+      ],
+      "to": [
+        28,
+        33.75
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          28,
+          32
+        ],
+        "to": [
+          44,
+          32
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          44,
+          32
+        ],
+        "corner": [
+          49,
+          32
+        ],
+        "to": [
+          49,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          27
+        ],
+        "to": [
+          49,
+          24
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          49,
+          24
+        ],
+        "corner": [
+          49,
+          21
+        ],
+        "to": [
+          52,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          52,
+          21
+        ],
+        "to": [
+          56,
+          21
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          56,
+          21
+        ],
+        "corner": [
+          59,
+          21
+        ],
+        "to": [
+          59,
+          18
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          59,
+          18
+        ],
+        "corner": [
+          59,
+          14
+        ],
+        "to": [
+          55,
+          14
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          55,
+          14
+        ],
+        "to": [
+          43,
+          14
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          43,
+          14
+        ],
+        "corner": [
+          39,
+          14
+        ],
+        "to": [
+          39,
+          18
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          39,
+          18
+        ],
+        "corner": [
+          39,
+          22
+        ],
+        "to": [
+          35,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          35,
+          22
+        ],
+        "to": [
+          27,
+          22
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          27,
+          22
+        ],
+        "corner": [
+          23,
+          22
+        ],
+        "to": [
+          23,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          23,
+          18
+        ],
+        "to": [
+          23,
+          12
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          23,
+          12
+        ],
+        "corner": [
+          23,
+          8
+        ],
+        "to": [
+          27,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          27,
+          8
+        ],
+        "to": [
+          34,
+          8
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          34,
+          8
+        ],
+        "corner": [
+          37,
+          8
+        ],
+        "to": [
+          37,
+          5
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          5
+        ],
+        "to": [
+          46,
+          5
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          46,
+          5
+        ],
+        "corner": [
+          53,
+          5
+        ],
+        "to": [
+          53,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          53,
+          12
+        ],
+        "to": [
+          53,
+          14
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          53,
+          14
+        ],
+        "to": [
+          48,
+          14
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          48,
+          14
+        ],
+        "corner": [
+          44,
+          14
+        ],
+        "to": [
+          44,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          18
+        ],
+        "to": [
+          44,
+          24
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          44,
+          24
+        ],
+        "corner": [
+          44,
+          29
+        ],
+        "to": [
+          39,
+          29
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          29
+        ],
+        "to": [
+          31,
+          29
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          31,
+          29
+        ],
+        "corner": [
+          28,
+          29
+        ],
+        "to": [
+          28,
+          32
+        ]
+      }
+    ]
+  }
+}

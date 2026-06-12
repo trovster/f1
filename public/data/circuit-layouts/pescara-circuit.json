@@ -1,0 +1,103 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "pescara-circuit",
+  "title": "Pescara Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 53,
+    "height": 28,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        2.97,
+        23.65
+      ],
+      "to": [
+        3.03,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          25
+        ],
+        "to": [
+          50,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          50,
+          24
+        ],
+        "to": [
+          44,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          7
+        ],
+        "to": [
+          28,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          28,
+          3
+        ],
+        "to": [
+          18,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          18,
+          8
+        ],
+        "to": [
+          12,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          12,
+          4
+        ],
+        "to": [
+          4,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          4,
+          13
+        ],
+        "to": [
+          3,
+          25
+        ]
+      }
+    ]
+  }
+}

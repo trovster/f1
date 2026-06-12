@@ -1,0 +1,259 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "monza",
+  "title": "Autodromo Nazionale di Monza",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 52,
+    "height": 36,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        18,
+        30.25
+      ],
+      "to": [
+        18,
+        32.75
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          18,
+          31
+        ],
+        "to": [
+          41,
+          31
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          41,
+          31
+        ],
+        "to": [
+          41,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          41,
+          27
+        ],
+        "to": [
+          44,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          27
+        ],
+        "to": [
+          44,
+          22
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          44,
+          22
+        ],
+        "corner": [
+          44,
+          16
+        ],
+        "to": [
+          38,
+          16
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          38,
+          16
+        ],
+        "to": [
+          34,
+          16
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          34,
+          16
+        ],
+        "to": [
+          34,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          34,
+          12
+        ],
+        "to": [
+          30,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          30,
+          12
+        ],
+        "to": [
+          30,
+          16
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          30,
+          16
+        ],
+        "to": [
+          26,
+          16
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          26,
+          16
+        ],
+        "corner": [
+          20,
+          16
+        ],
+        "to": [
+          20,
+          10
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          20,
+          10
+        ],
+        "corner": [
+          14,
+          10
+        ],
+        "to": [
+          14,
+          16
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          14,
+          16
+        ],
+        "to": [
+          14,
+          20
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          14,
+          20
+        ],
+        "corner": [
+          14,
+          25
+        ],
+        "to": [
+          9,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          9,
+          25
+        ],
+        "to": [
+          6,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          6,
+          25
+        ],
+        "to": [
+          6,
+          30
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          6,
+          30
+        ],
+        "corner": [
+          6,
+          34
+        ],
+        "to": [
+          10,
+          34
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          10,
+          34
+        ],
+        "to": [
+          16,
+          34
+        ]
+      },
+      {
+        "type": "curve",
+        "from": [
+          16,
+          34
+        ],
+        "corner": [
+          18,
+          34
+        ],
+        "to": [
+          18,
+          31
+        ]
+      }
+    ]
+  }
+}

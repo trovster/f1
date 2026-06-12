@@ -31,7 +31,7 @@
 
     <div class="prose max-w-none text-zinc-700" @raw="track.content"></div>
 
-    <section webc:if="['monza', 'silverstone-circuit'].includes(track.slug)">
+    <section>
         <canvas
             data-circuit-layout
             :data-circuit="track.slug"

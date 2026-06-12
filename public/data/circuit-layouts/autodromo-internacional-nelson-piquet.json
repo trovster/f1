@@ -1,0 +1,103 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "autodromo-internacional-nelson-piquet",
+  "title": "Autódromo Internacional Nelson Piquet",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 53,
+    "height": 30,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        7.09,
+        23.65
+      ],
+      "to": [
+        6.91,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          7,
+          25
+        ],
+        "to": [
+          37,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          27
+        ],
+        "to": [
+          50,
+          19
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          50,
+          19
+        ],
+        "to": [
+          46,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          7
+        ],
+        "to": [
+          30,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          30,
+          3
+        ],
+        "to": [
+          14,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          14,
+          7
+        ],
+        "to": [
+          3,
+          15
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          15
+        ],
+        "to": [
+          7,
+          25
+        ]
+      }
+    ]
+  }
+}

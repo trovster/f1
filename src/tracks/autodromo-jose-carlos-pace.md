@@ -7,6 +7,7 @@ direction: "Anti-clockwise"
 length: 4309
 turns: 15
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Interlagos_circuit"
 ---

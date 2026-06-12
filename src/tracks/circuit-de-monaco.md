@@ -7,6 +7,7 @@ direction: "Clockwise"
 length: 3337
 turns: 19
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
 ---

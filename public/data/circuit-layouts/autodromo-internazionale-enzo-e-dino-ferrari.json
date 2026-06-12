@@ -1,0 +1,158 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "autodromo-internazionale-enzo-e-dino-ferrari",
+  "title": "Autodromo Internazionale Enzo e Dino Ferrari",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 46,
+    "height": 31,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        10,
+        26.65
+      ],
+      "to": [
+        10,
+        29.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          10,
+          28
+        ],
+        "to": [
+          34,
+          28
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          34,
+          28
+        ],
+        "to": [
+          43,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          43,
+          22
+        ],
+        "to": [
+          42,
+          14
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          42,
+          14
+        ],
+        "to": [
+          36,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          36,
+          10
+        ],
+        "to": [
+          35,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          35,
+          4
+        ],
+        "to": [
+          26,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          26,
+          3
+        ],
+        "to": [
+          20,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          20,
+          7
+        ],
+        "to": [
+          13,
+          6
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          13,
+          6
+        ],
+        "to": [
+          6,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          6,
+          11
+        ],
+        "to": [
+          3,
+          19
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          19
+        ],
+        "to": [
+          7,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          24
+        ],
+        "to": [
+          10,
+          28
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuito-de-monsanto",
+  "title": "Circuito de Monsanto",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 52,
+    "height": 31,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        8.13,
+        24.66
+      ],
+      "to": [
+        7.87,
+        27.34
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          8,
+          26
+        ],
+        "to": [
+          29,
+          28
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          29,
+          28
+        ],
+        "to": [
+          46,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          21
+        ],
+        "to": [
+          49,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          11
+        ],
+        "to": [
+          39,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          4
+        ],
+        "to": [
+          26,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          26,
+          7
+        ],
+        "to": [
+          19,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          19,
+          3
+        ],
+        "to": [
+          8,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          8
+        ],
+        "to": [
+          3,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          18
+        ],
+        "to": [
+          8,
+          26
+        ]
+      }
+    ]
+  }
+}

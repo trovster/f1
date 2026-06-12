@@ -10,6 +10,7 @@ layout: default.webc
         length,
         status,
         turns,
+        enabled,
         slug: page.fileSlug,
         content,
     })"

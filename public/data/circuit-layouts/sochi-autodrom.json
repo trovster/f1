@@ -1,0 +1,125 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "sochi-autodrom",
+  "title": "Sochi Autodrom",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 55,
+    "height": 27,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        4,
+        22.65
+      ],
+      "to": [
+        4,
+        25.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          4,
+          24
+        ],
+        "to": [
+          42,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          42,
+          24
+        ],
+        "to": [
+          52,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          52,
+          17
+        ],
+        "to": [
+          49,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          7
+        ],
+        "to": [
+          37,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          3
+        ],
+        "to": [
+          25,
+          6
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          25,
+          6
+        ],
+        "to": [
+          18,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          18,
+          12
+        ],
+        "to": [
+          9,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          9,
+          11
+        ],
+        "to": [
+          3,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          17
+        ],
+        "to": [
+          4,
+          24
+        ]
+      }
+    ]
+  }
+}

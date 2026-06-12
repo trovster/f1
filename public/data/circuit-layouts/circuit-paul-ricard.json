@@ -1,0 +1,147 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuit-paul-ricard",
+  "title": "Circuit Paul Ricard",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 54,
+    "height": 28,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        11,
+        23.65
+      ],
+      "to": [
+        11,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          11,
+          25
+        ],
+        "to": [
+          40,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          40,
+          25
+        ],
+        "to": [
+          51,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          51,
+          18
+        ],
+        "to": [
+          47,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          47,
+          10
+        ],
+        "to": [
+          37,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          9
+        ],
+        "to": [
+          33,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          33,
+          3
+        ],
+        "to": [
+          22,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          22,
+          3
+        ],
+        "to": [
+          14,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          14,
+          7
+        ],
+        "to": [
+          8,
+          5
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          5
+        ],
+        "to": [
+          3,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          12
+        ],
+        "to": [
+          7,
+          20
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          20
+        ],
+        "to": [
+          11,
+          25
+        ]
+      }
+    ]
+  }
+}

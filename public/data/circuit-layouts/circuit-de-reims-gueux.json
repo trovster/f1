@@ -1,0 +1,70 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuit-de-reims-gueux",
+  "title": "Circuit de Reims-Gueux",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 52,
+    "height": 26,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        2.94,
+        21.65
+      ],
+      "to": [
+        3.06,
+        24.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          23
+        ],
+        "to": [
+          49,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          21
+        ],
+        "to": [
+          42,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          42,
+          4
+        ],
+        "to": [
+          12,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          12,
+          3
+        ],
+        "to": [
+          3,
+          23
+        ]
+      }
+    ]
+  }
+}

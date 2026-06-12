@@ -1,0 +1,136 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "buddh-international-circuit",
+  "title": "Buddh International Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 52,
+    "height": 28,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        9,
+        23.65
+      ],
+      "to": [
+        9,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          9,
+          25
+        ],
+        "to": [
+          39,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          25
+        ],
+        "to": [
+          49,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          17
+        ],
+        "to": [
+          44,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          8
+        ],
+        "to": [
+          28,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          28,
+          8
+        ],
+        "to": [
+          24,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          24,
+          3
+        ],
+        "to": [
+          12,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          12,
+          3
+        ],
+        "to": [
+          4,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          4,
+          10
+        ],
+        "to": [
+          8,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          17
+        ],
+        "to": [
+          3,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          22
+        ],
+        "to": [
+          9,
+          25
+        ]
+      }
+    ]
+  }
+}

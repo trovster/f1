@@ -1,0 +1,158 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuit-of-the-americas",
+  "title": "Circuit of the Americas",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 55,
+    "height": 28,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        10,
+        23.65
+      ],
+      "to": [
+        10,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          10,
+          25
+        ],
+        "to": [
+          44,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          25
+        ],
+        "to": [
+          52,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          52,
+          18
+        ],
+        "to": [
+          46,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          13
+        ],
+        "to": [
+          49,
+          6
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          49,
+          6
+        ],
+        "to": [
+          36,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          36,
+          3
+        ],
+        "to": [
+          29,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          29,
+          7
+        ],
+        "to": [
+          24,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          24,
+          4
+        ],
+        "to": [
+          16,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          16,
+          9
+        ],
+        "to": [
+          7,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          7
+        ],
+        "to": [
+          3,
+          14
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          14
+        ],
+        "to": [
+          8,
+          19
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          19
+        ],
+        "to": [
+          10,
+          25
+        ]
+      }
+    ]
+  }
+}

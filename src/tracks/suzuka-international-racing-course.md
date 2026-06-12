@@ -7,6 +7,7 @@ direction: "Part clockwise and part anti-clockwise (figure of eight)"
 length: 5807
 turns: 18
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Suzuka_Circuit"
 ---

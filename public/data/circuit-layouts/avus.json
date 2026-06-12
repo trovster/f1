@@ -1,0 +1,92 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "avus",
+  "title": "AVUS",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 62,
+    "height": 16,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        7,
+        1.65
+      ],
+      "to": [
+        7,
+        4.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          7,
+          3
+        ],
+        "to": [
+          55,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          55,
+          3
+        ],
+        "to": [
+          59,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          59,
+          8
+        ],
+        "to": [
+          55,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          55,
+          13
+        ],
+        "to": [
+          7,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          13
+        ],
+        "to": [
+          3,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          8
+        ],
+        "to": [
+          7,
+          3
+        ]
+      }
+    ]
+  }
+}

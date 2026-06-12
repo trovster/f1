@@ -1,0 +1,125 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "autodromo-oscar-y-juan-galvez",
+  "title": "Autódromo Oscar y Juan Gálvez",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 53,
+    "height": 29,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        11,
+        24.65
+      ],
+      "to": [
+        11,
+        27.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          11,
+          26
+        ],
+        "to": [
+          40,
+          26
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          40,
+          26
+        ],
+        "to": [
+          50,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          50,
+          17
+        ],
+        "to": [
+          46,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          8
+        ],
+        "to": [
+          33,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          33,
+          3
+        ],
+        "to": [
+          22,
+          6
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          22,
+          6
+        ],
+        "to": [
+          13,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          13,
+          3
+        ],
+        "to": [
+          3,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          10
+        ],
+        "to": [
+          5,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          5,
+          21
+        ],
+        "to": [
+          11,
+          26
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "brands-hatch-circuit",
+  "title": "Brands Hatch Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 51,
+    "height": 30,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        14.12,
+        23.66
+      ],
+      "to": [
+        13.88,
+        26.34
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          14,
+          25
+        ],
+        "to": [
+          37,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          27
+        ],
+        "to": [
+          48,
+          20
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          48,
+          20
+        ],
+        "to": [
+          45,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          45,
+          9
+        ],
+        "to": [
+          34,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          34,
+          3
+        ],
+        "to": [
+          23,
+          6
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          23,
+          6
+        ],
+        "to": [
+          17,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          17,
+          12
+        ],
+        "to": [
+          8,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          10
+        ],
+        "to": [
+          3,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          17
+        ],
+        "to": [
+          7,
+          23
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          23
+        ],
+        "to": [
+          14,
+          25
+        ]
+      }
+    ]
+  }
+}

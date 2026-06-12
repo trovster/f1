@@ -1,0 +1,147 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "valencia-street-circuit",
+  "title": "Valencia Street Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 53,
+    "height": 27,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        3,
+        22.65
+      ],
+      "to": [
+        3,
+        25.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          24
+        ],
+        "to": [
+          39,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          24
+        ],
+        "to": [
+          50,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          50,
+          18
+        ],
+        "to": [
+          44,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          13
+        ],
+        "to": [
+          48,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          48,
+          7
+        ],
+        "to": [
+          39,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          3
+        ],
+        "to": [
+          23,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          23,
+          4
+        ],
+        "to": [
+          19,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          19,
+          9
+        ],
+        "to": [
+          10,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          10,
+          9
+        ],
+        "to": [
+          3,
+          15
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          15
+        ],
+        "to": [
+          7,
+          21
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          21
+        ],
+        "to": [
+          3,
+          24
+        ]
+      }
+    ]
+  }
+}

@@ -7,6 +7,7 @@ direction: "Clockwise"
 length: 5891
 turns: 18
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Silverstone_Circuit"
 ---

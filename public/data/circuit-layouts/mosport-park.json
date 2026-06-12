@@ -1,0 +1,136 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "mosport-park",
+  "title": "Mosport Park",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 51,
+    "height": 28,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        11,
+        23.65
+      ],
+      "to": [
+        11,
+        26.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          11,
+          25
+        ],
+        "to": [
+          38,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          38,
+          25
+        ],
+        "to": [
+          48,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          48,
+          18
+        ],
+        "to": [
+          44,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          9
+        ],
+        "to": [
+          35,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          35,
+          3
+        ],
+        "to": [
+          25,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          25,
+          4
+        ],
+        "to": [
+          19,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          19,
+          10
+        ],
+        "to": [
+          10,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          10,
+          8
+        ],
+        "to": [
+          3,
+          15
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          15
+        ],
+        "to": [
+          6,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          6,
+          22
+        ],
+        "to": [
+          11,
+          25
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuito-permanente-del-jarama",
+  "title": "Circuito Permanente del Jarama",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 50,
+    "height": 29,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        12.95,
+        24.65
+      ],
+      "to": [
+        13.05,
+        27.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          13,
+          26
+        ],
+        "to": [
+          39,
+          25
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          39,
+          25
+        ],
+        "to": [
+          47,
+          19
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          47,
+          19
+        ],
+        "to": [
+          45,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          45,
+          11
+        ],
+        "to": [
+          35,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          35,
+          8
+        ],
+        "to": [
+          30,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          30,
+          3
+        ],
+        "to": [
+          20,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          20,
+          4
+        ],
+        "to": [
+          14,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          14,
+          10
+        ],
+        "to": [
+          7,
+          10
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          10
+        ],
+        "to": [
+          3,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          17
+        ],
+        "to": [
+          8,
+          23
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          8,
+          23
+        ],
+        "to": [
+          13,
+          26
+        ]
+      }
+    ]
+  }
+}

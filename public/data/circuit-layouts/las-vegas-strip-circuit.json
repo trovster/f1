@@ -1,0 +1,147 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "las-vegas-strip-circuit",
+  "title": "Las Vegas Strip Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 54,
+    "height": 26,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        3,
+        21.65
+      ],
+      "to": [
+        3,
+        24.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          23
+        ],
+        "to": [
+          45,
+          23
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          45,
+          23
+        ],
+        "to": [
+          51,
+          18
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          51,
+          18
+        ],
+        "to": [
+          47,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          47,
+          12
+        ],
+        "to": [
+          15,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          15,
+          12
+        ],
+        "to": [
+          12,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          12,
+          7
+        ],
+        "to": [
+          40,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          40,
+          7
+        ],
+        "to": [
+          44,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          3
+        ],
+        "to": [
+          10,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          10,
+          3
+        ],
+        "to": [
+          3,
+          9
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          9
+        ],
+        "to": [
+          7,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          7,
+          17
+        ],
+        "to": [
+          3,
+          23
+        ]
+      }
+    ]
+  }
+}

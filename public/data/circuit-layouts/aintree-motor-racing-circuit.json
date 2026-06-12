@@ -1,0 +1,103 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "aintree-motor-racing-circuit",
+  "title": "Aintree Motor Racing Circuit",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 51,
+    "height": 31,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        14.95,
+        26.65
+      ],
+      "to": [
+        15.05,
+        29.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          15,
+          28
+        ],
+        "to": [
+          43,
+          27
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          43,
+          27
+        ],
+        "to": [
+          48,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          48,
+          17
+        ],
+        "to": [
+          41,
+          5
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          41,
+          5
+        ],
+        "to": [
+          18,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          18,
+          3
+        ],
+        "to": [
+          3,
+          11
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          11
+        ],
+        "to": [
+          6,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          6,
+          24
+        ],
+        "to": [
+          15,
+          28
+        ]
+      }
+    ]
+  }
+}

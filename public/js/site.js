@@ -1,4 +1,4 @@
-const LAYOUTS_URL = "/data/circuit-layouts.json"
+const LAYOUTS_BASE_URL = "/data/circuit-layouts/"
 const DEFAULT_GAP = 20
 const CANVAS_PADDING = 48
 
@@ -46,6 +46,37 @@ function drawGrid(context, layout, gap) {
             context.fill()
         }
     }
+}
+
+function getLayoutBounds(layout, gap) {
+    const points = layout.segments.flatMap((segment) => {
+        const segmentPoints = [segment.from, segment.to]
+
+        if (segment.corner) {
+            segmentPoints.push(segment.corner)
+        }
+
+        return segmentPoints
+    })
+
+    if (layout.startLine) {
+        points.push(layout.startLine.from, layout.startLine.to)
+    }
+
+    if (!points.length) {
+        return
+    }
+
+    const canvasPoints = points.map((point) => pointToCanvas(point, gap))
+    const xs = canvasPoints.map(([x]) => x)
+    const ys = canvasPoints.map(([, y]) => y)
+    const strokePadding = (layout.thickness || 1) + 12
+    const x = Math.min(...xs) - strokePadding
+    const y = Math.min(...ys) - strokePadding
+    const width = Math.max(...xs) - Math.min(...xs) + strokePadding * 2
+    const height = Math.max(...ys) - Math.min(...ys) + strokePadding * 2
+
+    return { x, y, width, height }
 }
 
 function traceSegments(context, layout, gap) {
@@ -117,13 +148,18 @@ function drawCircuit(canvas, layout, globalGrid = {}) {
 
     const { context, width, height } = preparedCanvas
     const gap = layout.gap || globalGrid.gap || DEFAULT_GAP
-    const worldWidth = layout.width * gap
-    const worldHeight = layout.height * gap
+    const bounds = getLayoutBounds(layout, gap)
+
+    if (!bounds) {
+        canvas.hidden = true
+        return
+    }
+
     const availableWidth = Math.max(width - CANVAS_PADDING * 2, 1)
     const availableHeight = Math.max(height - CANVAS_PADDING * 2, 1)
-    const fitScale = Math.min(availableWidth / worldWidth, availableHeight / worldHeight)
-    const offsetX = (width - worldWidth * fitScale) / 2
-    const offsetY = (height - worldHeight * fitScale) / 2
+    const fitScale = Math.min(availableWidth / bounds.width, availableHeight / bounds.height)
+    const offsetX = width / 2 - (bounds.x + bounds.width / 2) * fitScale
+    const offsetY = height / 2 - (bounds.y + bounds.height / 2) * fitScale
 
     context.clearRect(0, 0, width, height)
     context.fillStyle = "#fafafa"
@@ -140,11 +176,11 @@ function drawCircuit(canvas, layout, globalGrid = {}) {
     context.restore()
 }
 
-async function loadCircuitLayouts() {
-    const response = await fetch(LAYOUTS_URL)
+async function loadCircuitLayout(slug) {
+    const response = await fetch(`${LAYOUTS_BASE_URL}${slug}.json`)
 
     if (!response.ok) {
-        throw new Error(`Unable to load circuit layouts: ${response.status}`)
+        throw new Error(`Unable to load circuit layout "${slug}": ${response.status}`)
     }
 
     return response.json()
@@ -158,14 +194,25 @@ async function initialiseCircuitLayouts() {
     }
 
     try {
-        const data = await loadCircuitLayouts()
+        renderTargets = (
+            await Promise.all(
+                canvases.map(async (canvas) => {
+                    try {
+                        const data = await loadCircuitLayout(canvas.dataset.circuit)
 
-        renderTargets = canvases
-            .map((canvas) => ({
-                canvas,
-                layout: data.layouts?.[canvas.dataset.circuit],
-                grid: data.grid,
-            }))
+                        return {
+                            canvas,
+                            layout: data.enabled === false ? undefined : data.layout,
+                            grid: data.grid,
+                        }
+                    } catch (error) {
+                        console.warn(error)
+
+                        return { canvas }
+                    }
+                }),
+            )
+        )
             .filter(({ canvas, layout }) => {
                 if (!layout) {
                     canvas.hidden = true

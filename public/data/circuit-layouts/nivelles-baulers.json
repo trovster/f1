@@ -1,0 +1,114 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "nivelles-baulers",
+  "title": "Nivelles-Baulers",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 50,
+    "height": 27,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        8,
+        22.65
+      ],
+      "to": [
+        8,
+        25.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          8,
+          24
+        ],
+        "to": [
+          37,
+          24
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          37,
+          24
+        ],
+        "to": [
+          47,
+          17
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          47,
+          17
+        ],
+        "to": [
+          44,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          44,
+          8
+        ],
+        "to": [
+          32,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          32,
+          3
+        ],
+        "to": [
+          17,
+          4
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          17,
+          4
+        ],
+        "to": [
+          4,
+          12
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          4,
+          12
+        ],
+        "to": [
+          3,
+          20
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          20
+        ],
+        "to": [
+          8,
+          24
+        ]
+      }
+    ]
+  }
+}

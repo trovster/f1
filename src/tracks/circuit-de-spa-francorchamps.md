@@ -7,6 +7,7 @@ direction: "Clockwise"
 length: 7004
 turns: 20
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
 ---

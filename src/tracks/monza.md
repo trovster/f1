@@ -7,6 +7,7 @@ direction: "Clockwise"
 length: 5793
 turns: 11
 status: "current"
+enabled: true
 featured: true
 url: "https://en.wikipedia.org/wiki/Monza_Circuit"
 ---

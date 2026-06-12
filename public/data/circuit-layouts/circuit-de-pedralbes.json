@@ -1,0 +1,103 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "circuit-de-pedralbes",
+  "title": "Circuit de Pedralbes",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 54,
+    "height": 25,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        3,
+        20.65
+      ],
+      "to": [
+        3,
+        23.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          22
+        ],
+        "to": [
+          45,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          45,
+          22
+        ],
+        "to": [
+          51,
+          15
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          51,
+          15
+        ],
+        "to": [
+          46,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          7
+        ],
+        "to": [
+          18,
+          7
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          18,
+          7
+        ],
+        "to": [
+          13,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          13,
+          3
+        ],
+        "to": [
+          3,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          8
+        ],
+        "to": [
+          3,
+          22
+        ]
+      }
+    ]
+  }
+}

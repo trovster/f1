@@ -1,0 +1,136 @@
+{
+  "schema": "race-tracks-circuit-layout/v1",
+  "slug": "sebring-raceway",
+  "title": "Sebring Raceway",
+  "enabled": true,
+  "grid": {
+    "gap": 20
+  },
+  "layout": {
+    "width": 53,
+    "height": 25,
+    "thickness": 7,
+    "startLine": {
+      "from": [
+        3,
+        20.65
+      ],
+      "to": [
+        3,
+        23.35
+      ]
+    },
+    "segments": [
+      {
+        "type": "line",
+        "from": [
+          3,
+          22
+        ],
+        "to": [
+          46,
+          22
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          22
+        ],
+        "to": [
+          50,
+          16
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          50,
+          16
+        ],
+        "to": [
+          42,
+          13
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          42,
+          13
+        ],
+        "to": [
+          46,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          46,
+          8
+        ],
+        "to": [
+          38,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          38,
+          3
+        ],
+        "to": [
+          22,
+          3
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          22,
+          3
+        ],
+        "to": [
+          19,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          19,
+          8
+        ],
+        "to": [
+          9,
+          8
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          9,
+          8
+        ],
+        "to": [
+          3,
+          15
+        ]
+      },
+      {
+        "type": "line",
+        "from": [
+          3,
+          15
+        ],
+        "to": [
+          3,
+          22
+        ]
+      }
+    ]
+  }
+}
