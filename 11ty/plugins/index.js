@@ -1,4 +1,4 @@
-import { EleventyHtmlBasePlugin } from "@11ty/eleventy"
+import { HtmlBasePlugin } from "@11ty/eleventy"
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img"
 import EleventyWebcPlugin from "@11ty/eleventy-plugin-webc"
 import site from "../../src/data/site.js"
@@ -6,12 +6,10 @@ import site from "../../src/data/site.js"
 export default (config) => {
     const plugins = [
         {
-            plugin: EleventyHtmlBasePlugin,
+            plugin: HtmlBasePlugin,
             options: {
-                // WebC renders nested HTML multiple times, so we keep the base
-                // filters but replace the automatic URL transform with an
-                // idempotent version below.
-                extensions: "",
+                baseHref: config.pathPrefix,
+                extensions: "html",
             },
         },
         {
