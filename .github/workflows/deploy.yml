@@ -40,7 +40,7 @@ jobs:
         run: |
           npm install
           npm run clean
-          npx @11ty/eleventy --pathprefix=/race-track/
+          npx @11ty/eleventy --pathprefix=/f1/
           npm run css -- --minify
 
       - name: Upload artifact

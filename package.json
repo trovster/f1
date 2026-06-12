@@ -1,5 +1,5 @@
 {
-  "name": "race-tracks",
+  "name": "f1",
   "version": "0.0.1",
   "description": "Formula One tracks built using minimator.",
   "keywords": [],
@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/trovster/race-tracks.git"
+    "url": "git+https://github.com/trovster/f1.git"
   },
   "scripts": {
     "clean": "rm -rf dist",
