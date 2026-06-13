@@ -1,4 +1,3 @@
-const LAYOUTS_BASE_URL = "/data/circuit-layouts/"
 const DEFAULT_GAP = 20
 const CANVAS_PADDING = 48
 
@@ -176,11 +175,11 @@ function drawCircuit(canvas, layout, globalGrid = {}) {
     context.restore()
 }
 
-async function loadCircuitLayout(slug) {
-    const response = await fetch(`${LAYOUTS_BASE_URL}${slug}.json`)
+async function loadCircuitLayout(path) {
+    const response = await fetch(`${path}.json`)
 
     if (!response.ok) {
-        throw new Error(`Unable to load circuit layout "${slug}": ${response.status}`)
+        throw new Error(`Unable to load circuit layout "${path}": ${response.status}`)
     }
 
     return response.json()

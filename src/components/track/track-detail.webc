@@ -34,7 +34,7 @@
     <section>
         <canvas
             data-circuit-layout
-            :data-circuit="track.slug"
+            :data-circuit="htmlBaseUrl('/data/circuit-layouts/' + track.slug)"
             width="1200"
             height="760"
             aria-label="Circuit layout canvas"
