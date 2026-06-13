@@ -30,21 +30,15 @@ Create a new file in `src/tracks/` for each track.
 ```md
 ---
 title: Track Name
-length: 5793
-location: Place Name
+location: Place Name, Country Name
 city: City Name
 country: Country Name
-type: Race circuit
 direction: Clockwise
-lengthKm: 5.793
-lengthMiles: 3.600
+length: 5793
 turns: 11
-grandsPrix: ["Example Grand Prix"]
-seasons: "1950–2025"
-grandsPrixHeld: 75
 status: current
+enabled: true
 url: https://en.wikipedia.org/wiki/Example_Circuit
-source: https://en.wikipedia.org/wiki/List_of_Formula_One_circuits#Circuits
 ---
 Info.
 ```
