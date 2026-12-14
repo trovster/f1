@@ -119,7 +119,8 @@ kbd {
     .morph {
       display: inline;
     }
-    .drawing {
+    .drawing,
+    .marker {
       display: none;
     }
   }
@@ -132,6 +133,8 @@ kbd {
     opacity: 0;
   }
   .marker {
+    /* Restarts each time is-morphing lifts and the marker is shown again. */
+    animation: fade-in 0.4s ease-out both;
     .finish {
       stroke: var(--accent);
     }
@@ -549,6 +552,11 @@ kbd {
 ::view-transition-new(details) {
   animation: 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.06s both arrive;
 }
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
 @keyframes leave {
   to {
     opacity: 0;
@@ -713,6 +721,9 @@ kbd {
 }
 .country {
   flex: 0 1 13rem;
+  @media (max-width: 40rem) {
+    flex-basis: 100%;
+  }
   .icon {
     inset-inline-end: 1rem;
   }
@@ -734,6 +745,14 @@ kbd {
 
   label {
     position: relative;
+  }
+  /* Small screens: chips and country stretch to match the search above. */
+  @media (max-width: 40rem) {
+    flex: 1 1 100%;
+    label {
+      flex: 1;
+      text-align: center;
+    }
   }
   input {
     position: absolute;

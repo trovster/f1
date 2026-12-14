@@ -108,7 +108,7 @@ function thumbnail({ circuit, lap }: (typeof entries)[number]) {
   const crop = (MARGIN - 1) * GAP;
   const w = circuit.width * GAP - crop * 2;
   const h = circuit.height * GAP - crop * 2;
-  const stroke = Math.max(circuit.thickness, Math.max(w, h) / 24);
+  const stroke = Math.max(circuit.thickness, Math.max(w, h) / 40);
   const [sx, sy] = lap[0];
   return `<svg viewBox="${crop} ${crop} ${w} ${h}" aria-hidden="true" focusable="false"><path d="${lapPath(lap)}" fill="none" stroke-width="${stroke.toFixed(1)}"/><circle cx="${unit(sx)}" cy="${unit(sy)}" r="${(stroke * 0.9).toFixed(1)}"/></svg>`;
 }

@@ -392,8 +392,10 @@ export function resample(lap: readonly Point[], count: number): Point[] {
 }
 
 // Direction of travel across the start line, in degrees (0 = east, 90 = south).
+// Looks half a dot ahead: the start can sit on a vertex, so lap[1] may equal lap[0].
 export function startAngle(lap: readonly Point[]): number {
-  const [a, b] = [lap[0], lap[1]];
+  const a = lap[0];
+  const b = lap.find((p) => len(sub(p, a)) >= 0.5) ?? lap[1];
   return (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
 }
 

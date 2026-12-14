@@ -4,7 +4,6 @@
 import { GAP, lapPath, startAngle } from "./circuit.ts";
 import {
   align,
-  along,
   clamp01,
   easeInOut,
   fit,
@@ -14,7 +13,6 @@ import {
   polyline,
   reorder,
   seedLoop,
-  startIndex,
   STROKE,
   type Fit,
   type Frame,
@@ -199,12 +197,7 @@ export function createStage({ svg, canvas, frame, onTick }: StageOptions) {
     const first = !pose;
     const start: Pose = first ? { ...target, cols: 0, rows: 0 } : pose!;
     const from = first ? seedLoop(box, to.length / 2) : pts.slice();
-    const alignment = align(from, to);
-    const goal = reorder(to, alignment);
-    const n = from.length / 2;
-    // The start line laps the loop to its new place, riding the morphing curve.
-    const half = n / 2;
-    const lapTo = ((startIndex(alignment, n) + half) % n) - half;
+    const goal = reorder(to, align(from, to));
     const live = new Float32Array(from.length);
     const begin = performance.now();
     svg.classList.add("is-morphing");
@@ -213,9 +206,7 @@ export function createStage({ svg, canvas, frame, onTick }: StageOptions) {
       const t = clamp01((now - begin) / DURATION);
       const eased = easeInOut(t);
       pts = interpolate(from, goal, t, live);
-      const here = mix(start, target, eased);
-      [here.mx, here.my] = along(pts, lapTo * eased);
-      paint(here, pts);
+      paint(mix(start, target, eased), pts);
       onTick?.(eased);
       if (t < 1) {
         frameId = requestAnimationFrame(tick);

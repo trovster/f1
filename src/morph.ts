@@ -79,19 +79,6 @@ export function align(from: Float32Array, to: Float32Array): Alignment {
   return best;
 }
 
-// Where, in the re-ordered lap, the destination's start line ends up.
-export const startIndex = ({ offset, reverse }: Alignment, n: number) => (reverse ? offset : (n - offset) % n);
-
-// A point `at` of the way round the loop (fractional, may be negative), as [x, y].
-export function along(points: Float32Array, at: number): [number, number] {
-  const n = points.length / 2;
-  const lo = Math.floor(at);
-  const f = at - lo;
-  const a = (((lo % n) + n) % n) * 2;
-  const b = ((((lo + 1) % n) + n) % n) * 2;
-  return [lerp(points[a], points[b], f), lerp(points[a + 1], points[b + 1], f)];
-}
-
 // `to` re-ordered so that point i is the one `from` point i should travel to.
 export function reorder(to: Float32Array, { offset, reverse }: Alignment): Float32Array {
   const n = to.length / 2;

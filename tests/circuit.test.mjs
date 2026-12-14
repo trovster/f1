@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { compile, expand, parseTrack, resample, straighten } from "../src/circuit.ts";
+import { compile, expand, parseTrack, resample, startAngle, straighten } from "../src/circuit.ts";
 
 const dir = new URL("../src/tracks/", import.meta.url);
 const tracks = readdirSync(dir)
@@ -44,3 +44,7 @@ for (const track of tracks.filter((t) => t.enabled)) {
     assert.ok(stray < 3, `strays ${stray.toFixed(2)} dots from the minimator drawing`);
   });
 }
+
+test("start angle skips a repeated first point", () => {
+  assert.equal(startAngle([[5, 5], [5, 5], [5, 2], [8, 2]]), -90);
+});

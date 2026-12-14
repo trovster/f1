@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { compile, straighten } from "../src/circuit.ts";
-import { align, along, fit, interpolate, lapPoints, reorder, startIndex } from "../src/morph.ts";
+import { align, fit, interpolate, lapPoints, reorder } from "../src/morph.ts";
 
 const frame = { x: 0, y: 0, w: 800, h: 600 };
 const loop = (layout, length = 1000) => compile({ slug: "t", heading: "E", layout, length });
@@ -45,14 +45,11 @@ test("alignment finds the cyclic shift and direction that move points least", ()
   }
 });
 
-test("the start line of the destination is found again after re-ordering", () => {
+test("re-ordering is never worse than not aligning", () => {
   const n = 120;
   const from = lapPoints(straighten(oval), fit(oval, frame), n);
   const to = lapPoints(straighten(tall), fit(tall, frame), n);
   const alignment = align(from, to);
-  const goal = reorder(to, alignment);
-  const i = startIndex(alignment, n);
-  assert.deepEqual([goal[i * 2], goal[i * 2 + 1]], [to[0], to[1]]);
   assert.ok(alignment.cost <= cost(from, to), "never worse than not aligning");
 });
 
@@ -68,11 +65,4 @@ test("interpolation starts at one lap, ends at the other, and keeps the loop clo
   const gap = (i, j) => Math.hypot(mid[i * 2] - mid[j * 2], mid[i * 2 + 1] - mid[j * 2 + 1]);
   const steps = Array.from({ length: n - 1 }, (_, i) => gap(i, i + 1));
   assert.ok(gap(n - 1, 0) <= Math.max(...steps) * 1.5);
-});
-
-test("along walks a loop by fractional points, wrapping both ways", () => {
-  const square = new Float32Array([0, 0, 10, 0, 10, 10, 0, 10]);
-  assert.deepEqual(along(square, 0.5), [5, 0]);
-  assert.deepEqual(along(square, -0.5), [0, 5]);
-  assert.deepEqual(along(square, 4), [0, 0]);
 });
