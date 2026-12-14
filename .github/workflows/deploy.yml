@@ -15,9 +15,6 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
-env:
-  URL: "https://trovster.github.io"
-
 jobs:
   build-and-deploy:
     environment:
@@ -35,13 +32,14 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version-file: ".nvmrc"
+          cache: npm
 
-      - name: Install and Build 🔧
+      - name: Install, check and build 🔧
         run: |
-          npm install
-          npm run clean
-          npx @11ty/eleventy --pathprefix=/f1/
-          npm run css -- --minify
+          npm ci
+          npm run check
+          npm test
+          npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

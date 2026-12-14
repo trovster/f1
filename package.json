@@ -1,9 +1,9 @@
 {
   "name": "f1",
-  "version": "0.0.1",
-  "description": "Formula One tracks built using minimator.",
-  "keywords": [],
-  "homepage": "https://f1.trovster.com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "F1 Circuits. Every Formula One layout, drawn with minimator.",
+  "homepage": "https://f1-circuits.trovster.com/",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -18,31 +18,21 @@
     "url": "git+https://github.com/trovster/f1.git"
   },
   "scripts": {
-    "clean": "rm -rf dist",
-    "11ty": "npx @11ty/eleventy $npm_config_pathprefix",
-    "css": "npx postcss ./public/css/site.css -o ./dist/css/site.css",
-    "prestart": "npm run clean",
-    "start": "npm run 11ty -- --serve --quiet & npm run css -- --watch",
-    "prebuild": "npm run clean",
-    "build": "npm run 11ty",
-    "postbuild": "npm run css -- --minify",
-    "test": "node --test",
-    "prettier": "npx prettier --write ."
-  },
-  "dependencies": {
-    "minimator": "github:maxwellito/minimator"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "circuit": "node tools/circuit.mjs",
+    "brand": "node tools/brand.mjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.5",
-    "@11ty/eleventy-fetch": "^4.0.1",
-    "@11ty/eleventy-img": "^6.0.4",
-    "@11ty/eleventy-plugin-webc": "^0.11.2",
-    "@tailwindcss/postcss": "^4.2.4",
-    "cssnano": "^8.0.0",
-    "dotenv": "^16.4.5",
-    "postcss": "^8.5.14",
-    "postcss-cli": "^11.0.1",
-    "prettier": "^3.8.3",
-    "tailwindcss": "^4.2.4"
+    "@types/node": "24.19.4",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  },
+  "dependencies": {
+    "@hugeicons/core-free-icons": "^4.4.0"
   }
 }

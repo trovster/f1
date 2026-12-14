@@ -1,7 +1,0 @@
-<nav aria-label="Primary">
-    <ul class="flex gap-4 text-sm font-medium">
-        <li><a href="/" class="link">Home</a></li>
-        <li><a href="/tracks/" class="link">Tracks</a></li>
-        <li><a href="/about/" class="link">About</a></li>
-    </ul>
-</nav>
